@@ -4,3 +4,4 @@
 3. 월간 우수 사원 선정하여 메인 Readme 게시
 
  - [[Commit Convention]]
+ - [[Branch Convention]]
