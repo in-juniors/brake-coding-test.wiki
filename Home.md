@@ -4,7 +4,7 @@
 3. 매월 우수 사원 선정하여 메인 Readme 게시
 4. 개인 폴더 분류는 최대한 문제 성격대로 실행합니다.
 
-## 문제 작성 요령
+## Conventions
  - [[Code Convention]]
  - [[Commit Convention]]
  - [[Branch Convention]]
