@@ -5,6 +5,6 @@
 4. 개인 폴더 분류는 최대한 문제 성격대로 실행합니다.
 
 ## 문제 작성 요령
- - [[Source Convention]]
+ - [[Code Convention]]
  - [[Commit Convention]]
  - [[Branch Convention]]
